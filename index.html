@@ -12,7 +12,7 @@
 <meta property="og:description" content="SOC investigations, SIEM, endpoint telemetry, network analysis, and evidence-led cybersecurity projects.">
 <meta property="og:url" content="https://ranbirmishra2004.github.io/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@400;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#070b1f;--bg2:#0c1330;--card:rgba(255,255,255,.04);--bd:rgba(255,255,255,.09);--tx:#e6eef8;--mu:#8e9ac0;--ac:#64ffda;--p:#7c3aed;--c:#06b6d4;--g:linear-gradient(135deg,#7c3aed,#06b6d4);--r:14px;
 --fd:'Space Grotesk',system-ui,sans-serif;--fb:'Inter',system-ui,sans-serif;--fm:'JetBrains Mono',Consolas,monospace;
@@ -203,13 +203,81 @@ pre.code{background:#05080f;color:#c9f6d8;border:1px solid var(--bd);border-radi
 .resume-actions{display:flex;gap:12px;flex-wrap:wrap;margin:-20px 0 22px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}.rv{opacity:1;transform:none}}
 @media print{.resume-frame{height:1000px}.site-footer{break-inside:avoid}}
+:root{--bg:#f4f6f1;--bg2:#e8ede7;--card:#fff;--bd:#d9e0d9;--tx:#19251f;--mu:#64726a;--ac:#087f62;--p:#d36a45;--c:#177d89;--g:linear-gradient(120deg,#087f62,#177d89);--r:8px;--fd:'Instrument Serif',Georgia,serif;--fb:'DM Sans',sans-serif;--fm:'IBM Plex Mono',Consolas,monospace;color-scheme:light}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#131a17;--bg2:#1d2722;--card:#19221e;--bd:#334139;--tx:#e8eee8;--mu:#a4b2a8;--ac:#70d1ae;--p:#ef9572;--c:#74bfca;--g:linear-gradient(120deg,#167b61,#267b83);color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#131a17;--bg2:#1d2722;--card:#19221e;--bd:#334139;--tx:#e8eee8;--mu:#a4b2a8;--ac:#70d1ae;--p:#ef9572;--c:#74bfca;--g:linear-gradient(120deg,#167b61,#267b83);color-scheme:dark}
+body:before{background-image:linear-gradient(rgba(8,127,98,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(8,127,98,.035) 1px,transparent 1px);background-size:36px 36px;mask-image:linear-gradient(to bottom,black,transparent 58%)}
+.hero:before{background:radial-gradient(ellipse,rgba(8,127,98,.12),rgba(211,106,69,.06) 45%,transparent 72%)}
+.hero h1{font-size:88px;line-height:.96;letter-spacing:0}
+.hero h1 span,h1 span,.big2 b{background:linear-gradient(110deg,var(--ac),var(--c));-webkit-background-clip:text;background-clip:text;color:transparent}
+h2{font-size:48px;line-height:1.04;letter-spacing:0}
+.hero-position:before{background:#1b9b70;box-shadow:0 0 0 4px rgba(27,155,112,.12)}
+.live:before{box-shadow:0 0 0 4px rgba(27,155,112,.12)}
+.btn{border-radius:6px;box-shadow:0 8px 18px rgba(8,127,98,.12)}
+.btn:hover{box-shadow:0 12px 24px rgba(8,127,98,.2)}
+.btn.o{color:var(--tx)}
+.card,.skill-evidence-card,.lab-track,.arch-node,.detect-overview-card,.lab-outcome,.big2 div,.fq details{border-radius:8px}
+.card:hover{border-color:rgba(8,127,98,.5);box-shadow:0 16px 36px rgba(28,55,39,.08)}
+.pill{border-radius:4px;background:rgba(8,127,98,.055)}
+.tab{border-radius:5px}.tab.on{background:#19251f;color:#fff}
+.hero-focus span{background:var(--card)}
+.st{background:var(--card);border-radius:7px}
+.term{background:#17211c;border-color:#35433a}
+.site-footer{background:linear-gradient(115deg,rgba(8,127,98,.11),transparent 42%),var(--bg2)}
+.site-footer:before{background:linear-gradient(90deg,var(--ac),var(--p),var(--c))}
+.footer-cta h2{font:400 44px/1.05 var(--fd)}
+.contact-role-card{background:linear-gradient(135deg,rgba(8,127,98,.1),rgba(211,106,69,.06)),var(--card)}
+.case-state.pending,.detect-state.pending,.lab-status.pending{color:#a65328}
+.detect-state.context,.detect-state.capture{color:var(--c)}
+.detect-state.context:before,.detect-state.capture:before{background:currentColor}
+.ti:before{border-color:var(--p)}
+.ai-dossier{display:grid;grid-template-columns:1.05fr .95fr;gap:22px;align-items:start}
+.ai-dossier .card{padding:clamp(22px,3vw,34px)}
+.ai-overline{display:flex;align-items:center;gap:9px;color:var(--ac);font:600 11px var(--fm);letter-spacing:1px;text-transform:uppercase}
+.ai-overline:before{content:"";width:8px;height:8px;border-radius:50%;background:var(--p)}
+.ai-dossier h3{margin:12px 0 10px;font:400 30px/1.1 var(--fd)}
+.ai-dossier p,.ai-dossier li{color:var(--mu);font-size:14px}
+.ai-dossier .ai-stack{display:flex;flex-wrap:wrap;gap:7px;margin-top:18px}
+.ai-dossier .ai-stack .pill{margin:0}
+.ai-flow{display:grid;gap:0;margin-top:20px}
+.ai-step{display:grid;grid-template-columns:38px minmax(0,1fr);gap:12px;padding:14px 0;border-top:1px solid var(--bd)}
+.ai-step-num{display:grid;place-items:center;width:34px;height:34px;border:1px solid var(--bd);border-radius:50%;color:var(--ac);font:600 11px var(--fm)}
+.ai-step h4{margin:0 0 3px;font:600 14px var(--fb);color:var(--tx)}
+.ai-step p{margin:0;font-size:13px}
+.ai-boundary{margin-top:16px;padding:14px 16px;border-left:3px solid var(--p);background:rgba(211,106,69,.07);color:var(--mu);font-size:13px}
+.ai-boundary b{color:var(--tx)}
+.ai-details{margin-top:16px;border-top:1px solid var(--bd)}
+.ai-details summary{padding:14px 0;color:var(--ac);font:600 12px var(--fm);cursor:pointer}
+.ai-details ul{margin:0;padding:0 0 0 18px}
+.project-tools{display:grid;grid-template-columns:minmax(220px,1fr) minmax(170px,220px) auto;gap:12px;align-items:end;margin:0 0 18px}
+.project-search-wrap label,.project-sort-wrap label{display:block;margin:0 0 6px;color:var(--mu);font:600 10px var(--fm);letter-spacing:.7px;text-transform:uppercase}
+.project-search,.project-sort{width:100%;height:44px;padding:0 13px;border:1px solid var(--bd);border-radius:6px;background:var(--card);color:var(--tx);font:14px var(--fb)}
+.project-search::placeholder{color:var(--mu)}
+.project-search:focus,.project-sort:focus{outline:2px solid color-mix(in srgb,var(--ac) 55%,transparent);outline-offset:2px}
+.project-reset{height:44px;padding:0 16px;border:1px solid var(--bd);border-radius:6px;background:transparent;color:var(--tx);font:600 12px var(--fm);cursor:pointer}
+.project-reset:hover{border-color:var(--ac);color:var(--ac)}
+.project-results{min-height:22px;margin:-7px 0 16px;color:var(--mu);font:11px var(--fm)}
+.project-empty{display:none;grid-column:1/-1;padding:32px;border:1px dashed var(--bd);border-radius:8px;color:var(--mu);text-align:center}
+.project-empty.show{display:block}
+.project-brief{margin-top:14px;border-top:1px solid var(--bd)}
+.project-brief summary{padding:12px 0 2px;color:var(--ac);font:600 10px var(--fm);letter-spacing:.5px;text-transform:uppercase;cursor:pointer}
+.project-brief summary:hover{text-decoration:underline}
+.project-brief-body{padding:8px 0 2px}
+.project-brief-body p{margin:0 0 10px;color:var(--mu);font-size:13px;line-height:1.7}
+.project-brief-body b{color:var(--tx)}
+.project-brief-body p:last-child{margin-bottom:0}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) body:before{background-image:linear-gradient(rgba(112,209,174,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(112,209,174,.035) 1px,transparent 1px)}}
+:root[data-theme="dark"] body:before{background-image:linear-gradient(rgba(112,209,174,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(112,209,174,.035) 1px,transparent 1px)}
+@media(max-width:980px){.hero h1{font-size:68px}h2{font-size:38px}}
+@media(max-width:760px){.ai-dossier{grid-template-columns:1fr}.hero h1{font-size:58px}.footer-cta h2{font-size:38px}.project-tools{grid-template-columns:minmax(0,1fr) minmax(135px,.75fr)}.project-reset{grid-column:1/-1;width:100%}}
+@media(max-width:420px){.hero h1{font-size:52px}h2{font-size:34px}.project-tools{grid-template-columns:1fr}.project-reset{grid-column:auto}}
 </style>
 </head>
 <body>
 <div id="bar"></div>
 <header><div class="w nav">
 <a class="brand" href="#home"><span class="lg">RM</span>Ranbir Mishra</a>
-<nav id="nav"><a href="#about">About</a><a href="#skills">Skills</a><a href="#labarchitecture">Lab</a><a href="#detections">Detection</a><a href="#projects">Projects</a><a href="#casefiles">Case Files</a><a href="#tryhackme">TryHackMe</a><a href="#experience">Journey</a><a href="#resume">Resume</a><a href="#contact">Contact</a></nav>
+<nav id="nav"><a href="#about">About</a><a href="#skills">Skills</a><a href="#labarchitecture">Lab</a><a href="#detections">Detection</a><a href="#projects">Projects</a><a href="#aiplatform">AI Platform</a><a href="#casefiles">Case Files</a><a href="#tryhackme">TryHackMe</a><a href="#experience">Journey</a><a href="#resume">Resume</a><a href="#contact">Contact</a></nav>
 <div class="nav-actions"><button class="ib" id="th" type="button" title="Toggle theme" aria-label="Toggle color theme" aria-pressed="false">◐</button><button class="btn o" type="button" onclick="window.print()">Print portfolio</button></div>
 </div></header>
 
@@ -341,31 +409,60 @@ pre.code{background:#05080f;color:#c9f6d8;border:1px solid var(--bd);border-radi
 
 <section id="projects"><div class="eb rv">// projects</div><h2 class="rv">Featured security projects</h2>
 <p class="sub rv">Six practical security projects spanning SIEM, AI-assisted analysis, endpoint detection, network defense, honeypot monitoring and application security. Each summary distinguishes documented capabilities from results still to validate.</p>
+<div class="project-tools rv"><div class="project-search-wrap"><label for="project-search">Search projects and technologies</label><input class="project-search" id="project-search" type="search" placeholder="Try Splunk, Flask, Wireshark..." autocomplete="off"></div><div class="project-sort-wrap"><label for="project-sort">Sort projects</label><select class="project-sort" id="project-sort"><option value="featured">Featured order</option><option value="title">Title A to Z</option></select></div><button class="project-reset" id="project-reset" type="button">Reset</button></div>
+<p class="project-results rv" id="project-results" role="status" aria-live="polite"></p>
 <div class="tabs" id="tabs"><button class="tab on" data-f="all">All</button><button class="tab" data-f="soc">SIEM / SOC</button><button class="tab" data-f="ai">AI / Automation</button><button class="tab" data-f="edr">EDR</button><button class="tab" data-f="net">Network</button><button class="tab" data-f="honeypot">Honeypot</button><button class="tab" data-f="web">Web / VAPT</button></div>
 <div class="grid" id="pg">
 <div class="card pj rv" data-c="ai"><span class="tg">AI-assisted SOC · log analysis</span><h3 style="margin-top:6px">AI-Powered SOC Analyst Platform – Automated Security Log Analysis &amp; Incident Investigation</h3>
 <ul><li>Developed a Flask-based platform to analyze uploaded authentication logs and identify suspicious login patterns and brute-force activity.</li><li>Implemented IOC extraction, rule-based threat classification and MITRE ATT&amp;CK mapping to support structured investigation.</li><li>Integrated Ollama with Llama 3.2 for AI-assisted incident analysis, alongside a REST API and SQLite-backed incident management.</li><li>Generated downloadable investigation reports to support analysis and documentation; AI findings support analyst review rather than replace it.</li></ul>
+<details class="project-brief"><summary>Read detailed project notes</summary><div class="project-brief-body"><p><b>Objective:</b> make authentication-log review more structured by bringing suspicious-pattern detection, indicator extraction, investigation context, incident records, and report generation into one platform.</p><p><b>Approach:</b> Flask provides the application layer; rule-based classification identifies candidate activity, while Ollama with Llama 3.2 adds analyst-assistance. SQLite stores incident-management data, and REST API functionality supports programmatic access.</p><p><b>Analyst value:</b> findings and ATT&amp;CK context are organized for review, with downloadable reports to support documentation and handoff.</p><p><b>Validation boundary:</b> the portfolio describes implemented capabilities, not measured detection accuracy, production deployment, autonomous response, or a benchmark result.</p><p><b>More detail:</b> <a class="detect-project-link" href="#aiplatform">Open the AI platform dossier →</a></p></div></details>
 <div class="ft"><span class="pill">Python</span><span class="pill">Flask</span><span class="pill">SQLite</span><span class="pill">Ollama</span><span class="pill">Llama 3.2</span><span class="pill">REST API</span><span class="pill">MITRE ATT&amp;CK</span></div></div>
 <div class="card pj rv" data-c="honeypot"><span class="tg">SSH honeypot · Cowrie 3.1.1</span><h3 style="margin-top:6px">Cowrie SSH Honeypot: Session Monitoring &amp; Log Analysis</h3>
 <ul><li>Deployed Cowrie on an Ubuntu VM and used a Kali VM as an authorized test client inside an isolated VMware lab; SSH listening on TCP 2222.</li><li>Correlated Cowrie text and JSON events into one recorded session: one accepted test login and five shell-command events (whoami, hostname, uname -a, pwd and exit).</li><li>Summarized authentication, source, session and command evidence with shell tools and Python, then mapped only supported behavior to MITRE ATT&amp;CK (including T1021.004, T1033 and T1082).</li><li><b>Evidence limits:</b> the test produced zero failed logins, so no brute-force detection is claimed. Cowrie's shell is emulated; the commands did not execute on the Ubuntu host, and the activity was generated by the author—not a real attacker.</li></ul>
+<details class="project-brief"><summary>Read detailed project notes</summary><div class="project-brief-body"><p><b>Objective:</b> study how an SSH honeypot records connection and session behavior, then turn its raw logs into a coherent analyst summary.</p><p><b>Environment:</b> Cowrie 3.1.1 ran on an Ubuntu VM. A Kali VM made one authorized test connection to TCP 2222 inside the isolated VMware lab.</p><p><b>Analysis:</b> text and JSON events were correlated by session, then reviewed for authentication, source, and command context. Five emulated shell commands were recorded and mapped only where the observed behavior supported the mapping.</p><p><b>Observed result:</b> one accepted test login, five commands, and zero failed logins. This is a session-analysis exercise, not evidence of live attacker activity or credential guessing.</p><p><b>Important limitation:</b> Cowrie presents an emulated shell. The commands did not run on the Ubuntu host; no host compromise or automated alert is claimed.</p></div></details>
 <div class="ft"><span class="pill">Cowrie 3.1.1</span><span class="pill">Ubuntu</span><span class="pill">Kali Linux</span><span class="pill">SSH · TCP 2222</span><span class="pill">JSON logs</span><span class="pill">Python</span><span class="pill">MITRE ATT&amp;CK</span></div></div>
 <div class="card pj rv" data-c="soc"><span class="tg">SIEM · Splunk</span><h3 style="margin-top:6px">SIEM-Based SOC Monitoring, Threat Detection &amp; Incident Investigation</h3>
 <ul><li>Deployed Splunk Enterprise 10.4.3 on an Ubuntu VM and a Windows 10 Universal Forwarder, sending events over TCP 9997 to a dedicated index.</li><li>Collected Windows Security, System, Application and PowerShell Operational logs; the report records 1,767 ingested events.</li><li>Built a threshold search for repeated Event ID 4625 failures and investigated five local test failures in case <b>SOC-001</b>, closed as controlled test activity.</li><li>Recovered from a forwarder outage after the server address changed. The report records dashboard panel evidence, but does not establish a complete six-panel dashboard or a captured alert firing.</li></ul>
+<details class="project-brief"><summary>Read detailed project notes</summary><div class="project-brief-body"><p><b>Objective:</b> build a small SIEM workflow that collects Windows events, supports a repeatable authentication search, and records the analyst's decision for a candidate alert.</p><p><b>Data path:</b> Windows 10 logs were sent by Splunk Universal Forwarder to Splunk Enterprise 10.4.3 on Ubuntu over TCP 9997 into a dedicated index. Collected sources included Security, System, Application, and PowerShell Operational logs.</p><p><b>Investigation:</b> a threshold search grouped Event ID 4625 failures by source and account. Five failures from loopback against a local test account were examined in SOC-001 and closed as controlled activity; compromise was not observed.</p><p><b>Operational lesson:</b> changing the server address interrupted forwarding. Recovery reinforced the need for stable destination configuration and checking the correct Windows event channel during investigation.</p><p><b>Evidence boundary:</b> 1,767 ingested events are documented. The available report does not establish a saved alert firing or a completed six-panel dashboard.</p></div></details>
 <div class="ft"><span class="pill">Splunk 10.4.3</span><span class="pill">SPL</span><span class="pill">Universal Forwarder</span><span class="pill">Windows Events</span><span class="pill">Ubuntu</span></div></div>
 <div class="card pj rv" data-c="edr"><span class="tg">EDR · MITRE ATT&amp;CK · Rule design</span><h3 style="margin-top:6px">Windows EDR Threat Detection &amp; Incident Response with LimaCharlie</h3>
 <ul><li>Enrolled a Windows 10 Pro VM in LimaCharlie and documented endpoint baselining and detection-rule configuration.</li><li>Planned rules cover PowerShell execution, a cmd.exe → PowerShell chain, scheduled-task creation and process-to-network activity.</li><li>Created, checked and removed a benign scheduled task (MITRE ATT&amp;CK T1053.005); this demonstrates the test activity, not a successful detection.</li><li>The report explicitly records <b>0 of 13 rules tested</b> and shows no custom rule firing or investigated alert. Detection validation remains in progress.</li></ul>
+<details class="project-brief"><summary>Read detailed project notes</summary><div class="project-brief-body"><p><b>Objective:</b> establish endpoint visibility and document detection-and-response scenarios for common Windows activity patterns.</p><p><b>Work completed:</b> a Windows 10 Pro VM was enrolled in LimaCharlie and baselined. Rule scenarios were documented for PowerShell, a cmd.exe-to-PowerShell chain, scheduled-task creation, and process-to-network activity.</p><p><b>Controlled exercise:</b> a benign scheduled task was created, checked, and removed. This confirms the test action only; an alert or detection was not observed in the available evidence.</p><p><b>Current status:</b> the report states 0 of 13 rules tested. Rule efficacy, custom-rule alerting, and incident-response outcomes remain unvalidated.</p><p><b>Next validation:</b> run one safe scenario at a time and preserve the source event, matching rule, alert, and analyst disposition before making an effectiveness claim.</p></div></details>
 <div class="ft"><span class="pill">LimaCharlie</span><span class="pill">Windows 10</span><span class="pill">D&amp;R Rules</span><span class="pill">T1053.005</span></div></div>
 <div class="card pj rv" data-c="net"><span class="tg">Network Security</span><h3 style="margin-top:6px">Network Security Monitoring, Packet Forensics &amp; Traffic Analysis</h3>
 <ul><li>Ran Nmap discovery against a lab target and examined the resulting traffic in Wireshark.</li><li>Captured a full-range SYN scan producing approximately 65,000 SYN packets, plus a separate controlled test of ten SYN probes.</li><li>Documented five suspicious traffic patterns, including reconnaissance (MITRE ATT&amp;CK T1046), then assessed them in the isolated lab context.</li><li>This was controlled traffic analysis: the report does not claim exploitation, data access or a real-world compromise.</li></ul>
+<details class="project-brief"><summary>Read detailed project notes</summary><div class="project-brief-body"><p><b>Objective:</b> practice moving from network discovery to packet-level review, and describe traffic in context rather than labeling isolated packets as malicious.</p><p><b>Approach:</b> Nmap-generated discovery traffic was inspected in Wireshark. A separate controlled exercise captured approximately 65,000 SYN packets across a full-range scan and ten SYN probes in a distinct test.</p><p><b>Analysis:</b> five traffic patterns were documented. Service-discovery behavior was mapped to ATT&amp;CK T1046 where supported, with the assessment kept within the isolated lab scope.</p><p><b>Evidence boundary:</b> this demonstrates controlled traffic capture and analysis. It does not claim exploitation, access to data, a real-world compromise, or an automated network alert.</p></div></details>
 <div class="ft"><span class="pill">Wireshark</span><span class="pill">Nmap</span><span class="pill">hping3</span><span class="pill">Kali</span></div></div>
 <div class="card pj rv" data-c="web"><span class="tg">VAPT · OWASP Top 10</span><h3 style="margin-top:6px">Web Application Vulnerability Assessment &amp; Mitigation (DVWA)</h3>
 <ul><li>Assessed a self-hosted DVWA instance at the Low security setting in an isolated Kali Linux lab.</li><li>Confirmed SQL injection, reflected and stored XSS, OS command injection, and security-misconfiguration findings with recorded evidence.</li><li>Tested seven candidate areas: brute force was not tested, and access-control testing was inconclusive—not a confirmed vulnerability.</li><li>Documented CVSS-based severity and remediation guidance. No remediation retest is claimed.</li><li>Nessus and OpenVAS results were excluded because those scans targeted other hosts; they are not represented as DVWA findings.</li></ul>
+<details class="project-brief"><summary>Read detailed project notes</summary><div class="project-brief-body"><p><b>Objective:</b> assess an intentionally vulnerable training application, keep the target boundary explicit, and tie each reported issue to in-scope evidence.</p><p><b>Scope:</b> the target was a self-hosted DVWA instance at Low security in an isolated Kali Linux lab. Results from Nessus and OpenVAS scans of other hosts were excluded from the DVWA findings.</p><p><b>Findings:</b> five issues were documented: SQL injection, reflected XSS, stored XSS, OS command injection, and security misconfiguration. The report rates command injection High and SQL injection/XSS Medium for this training target and provides remediation guidance.</p><p><b>Testing limits:</b> brute-force testing was not performed, access-control testing was inconclusive, and no remediation retest is claimed. These limits prevent the assessment from overstating coverage or fix verification.</p></div></details>
 <div class="ft"><span class="pill">Burp Suite</span><span class="pill">Nmap</span><span class="pill">OWASP ZAP</span><span class="pill">Nikto</span></div></div>
+<p class="project-empty" id="project-empty">No projects match this search. Try another term or reset the filters.</p>
 </div><h3 class="rv" style="font:700 24px var(--fd);margin:50px 0 18px">Full-stack development projects</h3>
 <div class="grid">
 <div class="card pj rv"><span class="tg">MERN · E-commerce</span><h3 style="margin-top:6px">Myntra E-Commerce Clone</h3><ul><li>Responsive React frontend with Node.js/Express backend and MongoDB.</li><li>JWT authentication/authorization, product browsing, category navigation.</li><li>Wishlist, cart, address management and order/checkout flows via REST APIs.</li></ul><div class="ft"><span class="pill">React</span><span class="pill">Node.js</span><span class="pill">Express</span><span class="pill">MongoDB</span><span class="pill">JWT</span><br><a class="btn o" style="margin-top:12px" href="https://visionary-cocada-21808e.netlify.app/" target="_blank" rel="noopener">Live Demo ↗</a></div></div>
 <div class="card pj rv"><span class="tg">MERN · MCA Thesis</span><h3 style="margin-top:6px">Smart Tour &amp; Travel Management App</h3><ul><li>Full-stack travel and trip management application built on the MERN stack as an MCA project.</li><li>Documented as a complete thesis covering design, implementation and testing.</li></ul><div class="ft"><span class="pill">MongoDB</span><span class="pill">Express</span><span class="pill">React</span><span class="pill">Node.js</span></div></div>
 </div></section>
+
+<section id="aiplatform" aria-labelledby="ai-title"><div class="eb rv">// project dossier · AI-assisted SOC</div><h2 class="rv" id="ai-title">AI-Powered SOC Analyst Platform</h2>
+<p class="sub rv">Automated security log analysis and incident investigation, designed to turn authentication-log evidence into a structured analyst workflow. The platform combines deterministic rules with AI-assisted analysis while keeping the analyst responsible for review.</p>
+<div class="ai-dossier">
+<article class="card rv"><span class="ai-overline">01 · Purpose &amp; capability</span><h3>From raw authentication logs to an investigation record</h3><p>The project addresses a practical SOC task: reviewing authentication activity, identifying suspicious patterns, and organizing the resulting evidence so an analyst can investigate it consistently.</p>
+<div class="ai-stack"><span class="pill">Python</span><span class="pill">Flask</span><span class="pill">SQLite</span><span class="pill">Ollama</span><span class="pill">Llama 3.2</span><span class="pill">REST API</span><span class="pill">MITRE ATT&amp;CK</span></div>
+<div class="ai-boundary"><b>Analyst in the loop:</b> AI-assisted findings support review. They are not represented as a confirmed incident, autonomous response, or substitute for validating the underlying events.</div>
+<details class="ai-details"><summary>Platform capabilities</summary><ul><li>Analyze uploaded authentication logs for suspicious login patterns and brute-force activity.</li><li>Extract indicators of compromise and apply rule-based threat classification.</li><li>Map relevant findings to MITRE ATT&amp;CK to provide investigation context.</li><li>Use Ollama with Llama 3.2 for AI-assisted incident analysis.</li><li>Manage incident records with SQLite, expose REST API functionality, and generate downloadable reports.</li></ul></details>
+</article>
+<article class="card rv"><span class="ai-overline">02 · Investigation flow</span><h3>A reviewable path through the evidence</h3>
+<div class="ai-flow">
+<div class="ai-step"><span class="ai-step-num">01</span><div><h4>Provide authentication logs</h4><p>The analyst uploads log data for analysis.</p></div></div>
+<div class="ai-step"><span class="ai-step-num">02</span><div><h4>Identify suspicious activity</h4><p>Rule-based classification highlights suspicious login patterns and potential brute-force activity.</p></div></div>
+<div class="ai-step"><span class="ai-step-num">03</span><div><h4>Enrich investigation context</h4><p>IOC extraction and ATT&amp;CK mapping help organize the details for investigation; Llama 3.2 provides AI-assisted analysis through Ollama.</p></div></div>
+<div class="ai-step"><span class="ai-step-num">04</span><div><h4>Manage and report</h4><p>Incident information is managed through the platform, with SQLite storage, REST API support, and downloadable reports.</p></div></div>
+</div>
+<div class="ai-boundary"><b>Evidence boundary:</b> This summary describes documented project capabilities. It does not claim measured detection accuracy, production deployment, autonomous containment, or validated performance against a benchmark.</div>
+</article>
+</div>
+</section>
 
 <section id="labarchitecture"><div class="eb rv">// security lab architecture</div><h2 class="rv">How the labs are put together</h2>
 <p class="sub rv">A project-by-project view of the telemetry paths and testing environments described in my reports. These are separate lab tracks—not one connected enterprise network.</p>
@@ -564,7 +661,7 @@ pre.code{background:#05080f;color:#c9f6d8;border:1px solid var(--bd);border-radi
 </div>
 <div class="footer-main">
 <div class="footer-brand-col"><a class="footer-brand" href="#home"><span class="lg">RM</span>Ranbir Mishra</a><p class="footer-about">SOC analyst and cybersecurity professional focused on SIEM investigations, endpoint telemetry, network analysis and practical, evidence-led security work.</p><span class="footer-status">Open to opportunities</span></div>
-<div class="footer-col"><h3>Explore</h3><div class="footer-links"><a href="#about">About me</a><a href="#skills">Technical skills</a><a href="#labarchitecture">Lab architecture</a><a href="#detections">Detection catalog</a><a href="#projects">Projects</a><a href="#casefiles">Security case studies</a><a href="#experience">Experience &amp; education</a></div></div>
+<div class="footer-col"><h3>Explore</h3><div class="footer-links"><a href="#about">About me</a><a href="#skills">Technical skills</a><a href="#labarchitecture">Lab architecture</a><a href="#detections">Detection catalog</a><a href="#projects">Projects</a><a href="#aiplatform">AI platform dossier</a><a href="#casefiles">Security case studies</a><a href="#experience">Experience &amp; education</a></div></div>
 <div class="footer-col"><h3>Focus areas</h3><div class="footer-links"><a href="#casestudy">SOC investigations</a><a href="#detections">SIEM detection use cases</a><a href="#casefiles">Network analysis</a><a href="#casefiles">Web security testing</a><a href="#detections">Endpoint detection status</a><a href="#certs">Certifications</a></div></div>
 <div class="footer-col"><h3>Connect</h3><div class="footer-links"><a href="mailto:ranbirmishra2004@gmail.com">Email me ↗</a><a href="tel:+917205873191">+91 72058 73191</a><a href="https://www.linkedin.com/in/ranbir-mishra-b5794a294" target="_blank" rel="noopener">LinkedIn ↗</a><a href="https://github.com/ranbirmishra2004" target="_blank" rel="noopener">GitHub ↗</a></div></div>
 </div>
@@ -598,10 +695,25 @@ const tm=document.getElementById('tm');let li=0,cc=0,html='';
 const [k,pr,tx]=L[li];if(k==='p'){cc++;tm.innerHTML=html+'<span class="p">'+pr+'</span>'+tx.slice(0,cc)+'<span class="cur"></span>';
 if(cc>=tx.length){html+='<span class="p">'+pr+'</span>'+tx+'\n';cc=0;li++;setTimeout(ty,450)}else setTimeout(ty,32)}
 else{html+=tx+'\n';tm.innerHTML=html;li++;setTimeout(ty,650)}})();
-// project filter
-document.getElementById('tabs').addEventListener('click',e=>{const b=e.target.closest('.tab');if(!b)return;
-document.querySelectorAll('.tab').forEach(t=>t.classList.toggle('on',t===b));
-document.querySelectorAll('#pg .card').forEach(c=>c.classList.toggle('hid',b.dataset.f!=='all'&&c.dataset.c!==b.dataset.f))});
+// Project directory
+const projectTabs=document.getElementById('tabs'),projectGrid=document.getElementById('pg'),projectSearch=document.getElementById('project-search'),projectSort=document.getElementById('project-sort'),projectReset=document.getElementById('project-reset'),projectResults=document.getElementById('project-results'),projectEmpty=document.getElementById('project-empty');
+const projectCards=[...projectGrid.querySelectorAll('.card')],featuredOrder=new Map(projectCards.map((card,index)=>[card,index]));
+let activeProjectFilter='all';
+function updateProjects(){
+const query=projectSearch.value.trim().toLowerCase();
+const matching=projectCards.filter(card=>activeProjectFilter==='all'||card.dataset.c===activeProjectFilter).filter(card=>!query||card.textContent.toLowerCase().includes(query));
+projectCards.forEach(card=>card.classList.toggle('hid',!matching.includes(card)));
+matching.sort(projectSort.value==='title'?(a,b)=>a.querySelector('h3').textContent.localeCompare(b.querySelector('h3').textContent):(a,b)=>featuredOrder.get(a)-featuredOrder.get(b));
+matching.forEach(card=>projectGrid.append(card));
+projectEmpty.classList.toggle('show',matching.length===0);
+projectResults.textContent=`${matching.length} of ${projectCards.length} security projects`+(query?` · matches “${projectSearch.value.trim()}”`:``);
+}
+projectTabs.addEventListener('click',e=>{const button=e.target.closest('.tab');if(!button)return;
+activeProjectFilter=button.dataset.f;projectTabs.querySelectorAll('.tab').forEach(tab=>{tab.classList.toggle('on',tab===button);tab.setAttribute('aria-pressed',String(tab===button))});updateProjects()});
+projectSearch.addEventListener('input',updateProjects);projectSort.addEventListener('change',updateProjects);
+projectReset.addEventListener('click',()=>{activeProjectFilter='all';projectSearch.value='';projectSort.value='featured';projectTabs.querySelectorAll('.tab').forEach((tab,index)=>{tab.classList.toggle('on',index===0);tab.setAttribute('aria-pressed',String(index===0))});updateProjects();projectSearch.focus()});
+projectTabs.querySelectorAll('.tab').forEach(tab=>tab.setAttribute('aria-pressed',String(tab.classList.contains('on'))));
+updateProjects();
 // theme
 const rt=document.documentElement,themeButton=document.getElementById('th');
 themeButton.setAttribute('aria-pressed',String(matchMedia('(prefers-color-scheme:dark)').matches));
